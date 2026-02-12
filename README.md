@@ -18,7 +18,7 @@ I like performance minded code, good tooling, and game feel that does not fight 
 
 ## 🧰 Tools and Tech
 - Unity (XR Interaction Toolkit)
-- GitHub, Git LFS
+- Git, Git LFS
 - Visual Studio, IntelliJ Rider
 - Basic 3D pipeline familiarity (assets, prefabs, materials, lighting concepts)
 
@@ -27,7 +27,7 @@ I like performance minded code, good tooling, and game feel that does not fight 
 A VR medieval tavern experience where you brew and serve potion recipes under pressure.  
 
 **What I did:** interaction systems, ingredient handling, object pooling, VR workflow setup.  
-**Itch**: https://beefnbrocoli.itch.io/the-last-call
+[**Itch**](https://beefnbrocoli.itch.io/the-last-call)
 
 ### *DisGo* (Capstone Project)
 A four player disco themed parkour and tag game built as a senior capstone project.  
@@ -41,8 +41,13 @@ Focused on smooth movement, responsive camera control, and music driven gameplay
 - Better architecture patterns for Unity projects
 - Rust for non game related projects
 
+## 🎥 Portfolio Showcase
+A short video highlighting selected school and personal projects, and including **TheLastCall**.
+
+▶️ Watch here: [YouTube](https://youtu.be/EMDV6vVydYY?si=ceh6UuPpn9V1yYhK)
+
 ## 📫 Contact
-- Web: https://www.haydenrooney.com
+- [Website](https://www.haydenrooney.com)
 
 <!--
 **ThePythonGamer/ThePythonGamer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
