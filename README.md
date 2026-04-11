@@ -34,7 +34,7 @@ A four player disco themed parkour and tag game built as a senior capstone proje
 Focused on smooth movement, responsive camera control, and music driven gameplay.
 
 **What I did:** systems, camera logic, FMOD music integration, and performance tuning.  
-**Steam**: Coming Soon!
+[**Steam**](https://store.steampowered.com/app/4309240/DisGo/)
 
 ## 📚 Currently learning
 - Haskell for functional programming knowledge
